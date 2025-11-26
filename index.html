@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aluga Web</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+        *{
+            font-family: "Inter", sans-serif;
+        }
+
+        @theme {
+            --color-laranja: #E04300;
+        }
+    </style>
+</head>
+
+<body class="">
+    <header class="flex justify-between p-4 lg:px-15 border-b border-black/15">
+        <div class="flex items-center gap-3">
+            <div class="w-9 h-9 bg-laranja rounded flex justify-center items-center">
+                <img src="imagens/icone.png" alt="" class="block">
+            </div>
+            <span class="text-xl font-bold text-laranja">Aluga Web</span>
+        </div>
+        <div>
+            <a href="loguin.html"
+                class="h-10 px-4 flex items-center gap-3 bg-laranj/20 rounded-md text-laranja fill-laranja duration-150 hover:bg-laranja hover:text-white hover:fill-white">
+                <box-icon name='user'></box-icon>
+                Entrar
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="mt-[100px] px-4 lg:flex lg:h-[calc(100vh_-_180px)] lg:mt-0 lg:*:flex-1 bg-laranja">
+            <div class="lg:flex lg:flex-col lg:justify-center lg:px-15">
+                <h2 class="text-center text-3xl font-extrabold mb-4"> Onde você quer morar</h2>
+                <div class="border-3 border-laranja flex items-center pl-4 pr-[6px] rounded-[40px]">
+                    <box-icon type='solid' name='map' class="fill-laranja"></box-icon>
+                    <input type="text" placeholder="Ex: Fortaleza" class="h-[75px] outline-none pl-4 flex-1">
+                    <div class="w-[63px] h-[63px] bg-laranja flex justify-center items-center rounded-full fill-white">
+                        <box-icon name='search'></box-icon>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:flex">
+                <img src="imagens/Mulher.png" alt="" class="block m-auto w-[270px] lg:w-auto lg:h-full pt-[50px]">
+            </div>
+        </div>
+        </div>
+    </main>
+
+
+
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+
+</body>
+
+</html>
